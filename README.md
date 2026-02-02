@@ -1,13 +1,13 @@
 
 # $${\color{green} \textbf{Who \ Am \ I?}}$$
 ## Ratnadeep sali
-  🌱  I’m currently pursuing DevOps
+  🌱  “I’m a DevOps Engineer experienced in CI/CD, cloud infrastructure on AWS, and containerization using Docker and Kubernetes, with a strong focus on automation and reliability.”
 
 
 ## Connect with Me:
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ratnadeep-sali-59104a30a/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ratandeepsali_0512/)
+
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=ratnadeepsali@gmail.com&su=Subject&body=MessageBody)
 </details>
 
